@@ -94,14 +94,6 @@ module "s3_with_notification" {
   tags                 = local.tags
 }
 
-#trivy:ignore:AVD-AWS-0086
-#trivy:ignore:AVD-AWS-0087
-#trivy:ignore:AVD-AWS-0088
-#trivy:ignore:AVD-AWS-0090
-#trivy:ignore:AVD-AWS-0091
-#trivy:ignore:AVD-AWS-0093
-#trivy:ignore:AVD-AWS-0094
-#trivy:ignore:AVD-AWS-0132
 resource "aws_s3_bucket" "non-modulised-bucket" {
   #checkov:skip=CKV2_AWS_6: "Ensure that S3 bucket has a Public Access block - This is not needed in our tests"
   #checkov:skip=CKV_AWS_18: "Ensure the S3 bucket has access logging enabled - This is not needed in our tests"
@@ -113,14 +105,7 @@ resource "aws_s3_bucket" "non-modulised-bucket" {
   bucket = "log-test-bucket-051683332738327"
 }
 
-#trivy:ignore:AVD-AWS-0086
-#trivy:ignore:AVD-AWS-0087
-#trivy:ignore:AVD-AWS-0088
-#trivy:ignore:AVD-AWS-0090
-#trivy:ignore:AVD-AWS-0091
-#trivy:ignore:AVD-AWS-0093
-#trivy:ignore:AVD-AWS-0094
-#trivy:ignore:AVD-AWS-0132
+
 resource "aws_s3_bucket" "non-modulised-bucket-2" {
   #checkov:skip=CKV2_AWS_6: "Ensure that S3 bucket has a Public Access block - This is not needed in our tests"
   #checkov:skip=CKV_AWS_18: "Ensure the S3 bucket has access logging enabled - This is not needed in our tests"
